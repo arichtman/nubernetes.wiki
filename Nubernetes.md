@@ -1,4 +1,5 @@
-Welcome to the nubernetes wiki!
+Kubernetes but Nu Metal.
+Extremely tenuous shitposting for the terminal YAML engineer.
 
 - Alive - P.O.D.
 - I Hate Everything About you - Three Days Grace (period)
